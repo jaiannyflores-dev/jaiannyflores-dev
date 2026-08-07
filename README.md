@@ -1,16 +1,26 @@
-## Hi there 👋
+## 🚀 Current Project
 
-<!--
-**jaiannyflores-dev/jaiannyflores-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💰 Financial Planning and Scenario Simulation Platform
 
-Here are some ideas to get you started:
+A full-stack application for organizing financial information, analyzing cash flow and simulating long-term financial scenarios.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+The project is being developed as a practical implementation of software engineering, project management, cloud infrastructure and DevOps practices.
+
+### ✨ Planned Features
+
+* 💵 Income and expense management
+* 🏦 Account and credit card management
+* 📈 Cash flow forecasting
+* 🧮 Debt repayment simulations
+* ⚖️ Comparison of financial strategies
+* 🎯 Financial goals and project planning
+* 📊 Interactive dashboards and indicators
+* 📄 CSV, spreadsheet and document imports
+* 🗄️ PostgreSQL database
+* 🔗 REST API development
+* 🔐 Authentication and access control
+* 🧪 Automated tests and CI/CD pipelines
+* ☁️ Cloud deployment
+* 📡 Monitoring and security practices
+
+> 🔒 The public demonstration will use fictional data to protect personal and financial information.
